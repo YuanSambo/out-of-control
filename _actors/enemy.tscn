@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://diuc2se0y6dvb"]
+
+[ext_resource type="Texture2D" uid="uid://bbonpr7n66gxh" path="res://icon.svg" id="1_c5cik"]
+
+[node name="Enemy" type="Node2D" unique_id=1133570527]
+scale = Vector2(0.5, 0.5)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=462985822]
+modulate = Color(1, 0, 0.016666412, 1)
+texture = ExtResource("1_c5cik")

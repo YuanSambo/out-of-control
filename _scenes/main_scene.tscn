@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dfj2aeio7qyjx"]
+
+[ext_resource type="Script" uid="uid://ctoltet7w6ftg" path="res://_scenes/main_scene.gd" id="1_knty1"]
+[ext_resource type="Texture2D" uid="uid://bbonpr7n66gxh" path="res://icon.svg" id="1_pr1g7"]
+[ext_resource type="Script" uid="uid://djtuqyna26i1s" path="res://_scenes/screen_manager.gd" id="3_6ns38"]
+[ext_resource type="PackedScene" uid="uid://diuc2se0y6dvb" path="res://_actors/enemy.tscn" id="3_vlmui"]
+[ext_resource type="Script" uid="uid://d3om13qvlscua" path="res://_scenes/enemy_spawner.gd" id="5_f5c2c"]
+
+[node name="MainScene" type="Node2D" unique_id=669234044]
+script = ExtResource("1_knty1")
+
+[node name="ScreenManager" type="Node" parent="." unique_id=791525227]
+script = ExtResource("3_6ns38")
+
+[node name="EnemySpawner" type="Node" parent="." unique_id=461580560]
+script = ExtResource("5_f5c2c")
+enemy_scene = ExtResource("3_vlmui")
+
+[node name="Center" type="Node2D" parent="." unique_id=1820052463]
+position = Vector2(608, 306)
+scale = Vector2(0.5, 0.5)
+
+[node name="Sprite2D" type="Sprite2D" parent="Center" unique_id=1012540549]
+texture = ExtResource("1_pr1g7")
